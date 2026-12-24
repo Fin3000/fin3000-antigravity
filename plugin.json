@@ -1,0 +1,24 @@
+{
+  "name": "fin3000",
+  "version": "1.6.2",
+  "description": "Prüfe offene Rechnungen, finde fehlende Belege und rufe Finanzberichte direkt aus den von dir freigegebenen Bereichen in Fin3000 ab.",
+  "author": {
+    "name": "Ideal3000 GmbH",
+    "url": "https://fin3000.com"
+  },
+  "homepage": "https://fin3000.com/ki-assistent/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "fin3000",
+    "buchhaltung",
+    "rechnungen",
+    "mcp"
+  ],
+  "logo": "assets/icon.png",
+  "displayName": "Fin3000",
+  "suggestedPrompts": [
+    "Welche Rechnungen sind überfällig?",
+    "Zu welchen Ausgaben fehlen Belege?",
+    "Wie hoch sind meine offenen Forderungen?"
+  ]
+}
