@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fin3000": {
+      "serverUrl": "https://api.fin3000.com/mcp"
+    }
+  }
+}
